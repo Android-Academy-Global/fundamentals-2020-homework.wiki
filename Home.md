@@ -2,7 +2,7 @@ Welcome to the fundamentals-2020-homework wiki!
 
 ## Politics of branches
 
-* **master** - contains all changes, it's the latest state of the project
+* **main** - contains all changes, it's the latest state of the project
 * **ex-***** - contains resolving of concrete home exercise plus code of previous exercises. Through these branches, you can observe the development of the project step-by-step.
 
 ## Descriptions of branches (in order of adding to the project)
